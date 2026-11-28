@@ -1,0 +1,744 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.navv img{
+    width: 40px;
+}
+nav{
+    background-color: #f5f5f7;
+    height: 45px;
+    padding: 0;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    gap: 45px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+}
+.navv a{
+    color: rgba(0, 0, 0, 0.8);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    font-family: SF Pro Text, SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif;
+}
+.navv a:hover{
+    color: rgba(0, 0, 0, 1);
+}
+.btn{
+    background-color: transparent;
+    border: none;
+    font-size: 25px;
+    cursor: pointer;
+    font: weight 0;;
+}
+.bag{
+    background-image: url("https://www.apple.com/v/home/ay/images/logos/bag__d1g7z6x6e3hy_large.svg");
+    width: 42px;
+    height: 42px;
+    cursor: pointer;
+   margin-top: 3px;
+}
+.content{
+    background-color:white;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #383838
+}
+.content a{
+    font-size: 14px;
+    font-weight: 10;
+    font-family:"SF Pro Text", "SF Pro Icons", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+    color:#06c;
+    letter-spacing: 0.2px;
+    text-decoration: none;
+}
+.content a:hover{
+    text-decoration: underline;
+}
+.head{
+   justify-content: center;
+   text-align: center;
+   margin-top: 50px;
+   font-size: 55px;
+   font-weight: 550;
+   font-family:"SF Pro Display", "SF Pro Icons", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+   color: #1d1d1f;
+   letter-spacing: -0.5px;
+}
+.main{
+    size: 55px;
+    background-color: #f5f5f7;
+    height: 610px;
+    padding-top: 10px;
+}
+.main p{
+    font-size: 28px;
+    font-weight: 400;
+    font-family:"SF Pro Text", "SF Pro Icons", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+    color: #1d1d1f;
+    letter-spacing: -0.5px;
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.main button{
+    font-size: 17px;
+    font-weight: 15;
+    font-family:"SF Pro Text", "SF Pro Icons", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+    height: 42px;
+    letter-spacing: 0.2px;
+    margin-left: 610;
+    margin-top: 15px;
+    background-color: #0071e3;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 20px;
+}
+.main button:hover{
+    background-color: #0060c2
+}
+#shop-ip{
+    font-size: 17px;
+    font-weight: 15;
+    font-family:"SF Pro Text", "SF Pro Icons", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+    height: 42px;
+    letter-spacing: 0.2px;
+    margin-left: 22px;
+    margin-top: 15px;
+    background-color: transparent;
+    color: #0060c9;
+    border: 1px solid #0060c9;
+    padding: 10px 20px;
+    cursor: pointer;
+    background-color: #f5f5f7;
+}
+#shop-ip:hover{
+    background-color: #0060c9;
+    color: white;
+}
+.phone{
+    width: 24%;
+    height: 60%;
+   margin-left: 37%;
+   margin-top: 20px;
+}
+.main2{
+    size: 55px;
+    background-color: #f5f5f7;
+    height: 600px;
+    padding-top: 40px;
+    margin-top: 20px;
+    font-size: 25px;
+    width: 100%
+}
+.main2 h1{
+    font-size: 52px;
+    font-weight: 550;
+    font-family:"SF Pro Display", "SF Pro Icons", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+    color: #1d1d1f;
+    letter-spacing: -0.5px;
+    text-align: center;
+}
+.main2 p{
+    font-size: 28px;
+    font-weight: 400;
+    font-family:"SF Pro Text", "SF Pro Icons", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+    color: #1d1d1f;
+    letter-spacing: -0.5px;
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.main2 button{
+    font-size: 17px;
+    font-weight: 15;
+    font-family:"SF Pro Text", "SF Pro Icons", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+    height: 42px;
+    letter-spacing: 0.2px;
+    margin-left: 640;
+    margin-top: 15px;
+    background-color: #0071e3;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 20px;
+}
+.main2 button:hover{
+    background-color: #0060c2
+}
+.main2 #buy{
+    font-size: 17px;
+    font-weight: 15;
+    font-family:"SF Pro Text", "SF Pro Icons", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+    height: 42px;
+    letter-spacing: 0.2px;
+    margin-left: 22px;
+    margin-top: 15px;
+    background-color: transparent;
+    color: #0060c9;
+    border: 1px solid #0060c9;
+    padding: 10px 20px;
+    cursor: pointer;
+    background-color: #f5f5f7;
+}
+.main2 #buy:hover{
+    background-color: #0060c9;
+    color: white;
+}
+.macbook{
+    width: 24%;
+    height: 60%;
+   margin-left: 39%;
+   margin-top: 20px;
+}
+.main3{
+    size: 55px;
+    background-color: black;
+    height: 600px;
+    padding-top: 40px;
+    margin-top: 20px;
+    font-size: 25px;
+    margin-bottom: 20px;
+    width: 100%
+}
+.main3 img{
+   margin-left: 24%;
+   margin-top: 10px;
+   width: 50%;
+  
+}
+.container{
+    display:grid;
+    grid-template-columns: 1fr 1fr; 
+    gap: 5px;
+}
+.product{
+    background-color: #f5f5f7;
+   height: 500px;
+   text-align: center;
+}
+.ipad{
+    width: 50%;
+    margin-top: 10px;
+}
+.product1{
+    background-color: #f5f5f7;
+   height: 500px;
+   text-align: center;
+}
+.product1 p{
+    font-size: 21px;
+    font-weight: 400;
+    font-family:"SF Pro Text", "SF Pro Icons", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+    color: #1f1f24;
+    letter-spacing: -0.5px;
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.product1 h1{
+    font-size: 40px;
+    font-weight: 550;
+    font-family:"SF Pro Display", "SF Pro Icons", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+    color: #1d1d1f;
+    letter-spacing: -0.5px;
+    text-align: center;
+    margin-top: 50px;
+}
+#lm{
+    font-size: 12px;
+    font-weight: 20;
+    font-family:"SF Pro Text", "SF Pro Icons", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+    height: 42px;
+    letter-spacing: 0.2px;
+    margin-left: 10px;
+    margin-top: 15px;
+    background-color: #0071e3;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 20px;
+}
+#lm:hover{
+    background-color: #0060c2
+}
+#buy2{
+    font-size: 12px;
+    font-weight: 20;
+    font-family:"SF Pro Text", "SF Pro Icons", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+    height: 42px;
+    letter-spacing: 0.2px;
+    margin-left: 10px;
+    margin-top: 15px;
+    color: #0060c9;
+    border: 1px solid #0060c9;
+    cursor: pointer;
+    background-color: #f5f5f7;
+}
+#buy2:hover{
+    background-color: #0060c9;
+    color: white;
+}
+.homee{
+    margin-top: 40px;
+    width: 270px;
+}
+.product p{
+    font-size: 21px;
+    font-weight: 400;
+    font-family:"SF Pro Text", "SF Pro Icons", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+    color: #1f1f24;
+    letter-spacing: -0.5px;
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.hv{
+    margin-top: 40;
+    width: 300px;
+}
+.product h1{
+    font-size: 40px;
+    font-weight: 550;
+    font-family:"SF Pro Display", "SF Pro Icons", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+    color: #1d1d1f;
+    letter-spacing: -0.5px;
+    text-align: center;
+    margin-top: 50px;
+}
+.product .ap{
+    width: 350px;
+    margin-top: 40;
+}
+.product .tradee{
+    margin-top: 40px;
+    width: 200px;
+}
+.product .pvvv{
+    margin-left: 30;
+}
+.product .tdin{
+     margin-top: 20px;
+    width: 750px;
+    height: 250;
+}
+.product #imm{
+    margin-right: 1000;
+}
+.slider{
+    width: 200%;
+    height: 500px;
+    overflow: hidden;
+    margin-top:20;
+    margin-bottom: 20;
+}
+.slides{
+    display: flex;
+    width: 300%;
+    animation: slide 9s infinite;
+}
+.slides img{
+    width: 33.333%;
+    height: 700px;
+    object-fit: cover;
+}
+@keyframes slide {
+    0%, 30% {
+        transform: translateX(0);
+    }
+
+    33%, 63% {
+        transform: translateX(-33.3333%);
+    }
+
+    66%, 96% {
+        transform: translateX(-66.6667%);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}
+.footer {
+    background-color: #f5f5f7;
+    padding: 30px 12%;
+    color: #6e6e73;
+    font-size: 12px;
+}
+.notes p {
+    margin: 12px 0;
+    line-height: 1.5;
+    font-size: 12px;
+    line-height: 1.3333733333;
+    font-weight: 400;
+    color: #0000008f;
+    letter-spacing: -0.01em;
+    font-family: "SF Pro Text", "Myriad Set Pro", "SF Pro Icons", "Apple Legacy Chevron", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+}
+
+.footer hr {
+    border: none;
+    border-top: 1px solid #d2d2d7;
+    margin: 25px 0;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.footer-links div {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-links h4 {
+    color: #1d1d1f;
+    font-size: 12px;
+}
+
+.footer-links a {
+    color: #6e6e73;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+.copyright {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #d2d2d7;
+    padding-top: 20px;
+    margin-top: 30px;
+    font-size: 12px;
+    color: #6e6e73;
+}
+
+.legal {
+    display: flex;
+    gap: 15px;
+}
+
+.legal a {
+    color: #6e6e73;
+    text-decoration: none;
+}
+
+.legal a:hover {
+    text-decoration: underline;
+}
+.copyright p{
+ margin: 12px 0;
+    line-height: 1.5;
+    font-size: 12px;
+    line-height: 1.3333733333;
+    font-weight: 400;
+    color: #0000008f;
+    letter-spacing: -0.01em;
+    font-family: "SF Pro Text", "Myriad Set Pro", "SF Pro Icons", "Apple Legacy Chevron", "Helvetica Neue", "Helvetica", "Arial", sans-serif;   
+}
+
+
+/* ===========================
+   RESPONSIVE / MOBILE LAYOUT
+   =========================== */
+
+/* Keep images inside their sections */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Bootstrap row is used for the product grid */
+.product-grid {
+    margin-left: 0;
+    margin-right: 0;
+}
+
+/* Tablet and mobile */
+@media (max-width: 768px) {
+    body {
+        overflow-x: hidden;
+    }
+
+    /* The navigation can be swiped horizontally on small screens */
+    nav {
+        height: 48px;
+        justify-content: flex-start;
+        gap: 18px;
+        padding: 0 14px;
+        overflow-x: auto;
+        white-space: nowrap;
+        scrollbar-width: none;
+    }
+
+    nav::-webkit-scrollbar {
+        display: none;
+    }
+
+    .navv img {
+        width: 28px;
+        flex: 0 0 auto;
+    }
+
+    .navv a {
+        font-size: 12px;
+        flex: 0 0 auto;
+    }
+
+    .navv .btn {
+        font-size: 22px;
+    }
+
+    .bag {
+        width: 28px;
+        height: 36px;
+        flex: 0 0 auto;
+    }
+
+    .content {
+        min-height: 62px;
+        height: auto;
+        padding: 12px 14px;
+        text-align: center;
+        font-size: 12px;
+    }
+
+    .content p {
+        margin: 0;
+        font-size: 12px;
+        line-height: 1.5;
+    }
+
+    .head,
+    .main2 h1 {
+        font-size: clamp(32px, 8vw, 46px);
+        margin-top: 22px;
+    }
+
+    .main,
+    .main2,
+    .main3 {
+        height: auto;
+        min-height: 0;
+        width: 100%;
+        padding: 22px 12px 28px;
+        margin-top: 12px;
+        text-align: center;
+    }
+
+    .main p,
+    .main2 p {
+        font-size: 18px;
+        line-height: 1.4;
+    }
+
+    .main button,
+    .main2 button,
+    .main3 button {
+        margin: 8px 4px;
+        display: inline-block;
+    }
+
+    .phone,
+    .macbook {
+        display: block;
+        width: 82%;
+        height: auto;
+        margin: 22px auto 0;
+    }
+
+    .main3 img {
+        display: block;
+        width: 90%;
+        height: auto;
+        margin: 10px auto 18px;
+    }
+
+    /* One product card per row on phones; two from Bootstrap md upward */
+    .product,
+    .product1 {
+        height: auto;
+        min-height: 390px;
+        padding: 20px 10px;
+        text-align: center;
+        overflow: hidden;
+    }
+
+    .product h1,
+    .product1 h1 {
+        font-size: 32px;
+        margin-top: 18px;
+    }
+
+    .product p,
+    .product1 p {
+        font-size: 17px;
+        line-height: 1.4;
+    }
+
+    .ipad {
+        width: 82%;
+        height: auto;
+        margin-top: 18px;
+    }
+
+    .homee {
+        width: 210px;
+        max-width: 80%;
+        margin-top: 18px;
+    }
+
+    .hv {
+        width: 85%;
+        height: auto;
+        margin: 18px auto 0;
+    }
+
+    .product .ap {
+        width: 85%;
+        height: auto;
+        margin: 22px auto 0;
+    }
+
+    .product .tradee {
+        width: 160px;
+        max-width: 75%;
+        margin-top: 18px;
+    }
+
+    .product .tdin {
+        width: 100%;
+        height: auto;
+        margin-top: 15px;
+    }
+
+    .product .pvvv {
+        margin-left: 0;
+    }
+
+    .slider {
+        width: 100%;
+        height: auto;
+        margin: 12px 0;
+        overflow: hidden;
+    }
+
+    .slides {
+        width: 300%;
+    }
+
+    .slides img {
+        width: 33.333%;
+        height: auto;
+        aspect-ratio: 16 / 9;
+        object-fit: cover;
+    }
+
+    .footer {
+        padding: 24px 16px;
+    }
+
+    .notes p {
+        overflow-wrap: anywhere;
+    }
+
+    .footer-links {
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        gap: 28px;
+    }
+
+    .footer-links > div {
+        width: calc(50% - 14px);
+    }
+
+    .copyright {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .copyright p {
+        margin: 0;
+    }
+
+    .legal {
+        flex-wrap: wrap;
+        gap: 10px 14px;
+    }
+}
+
+/* Small phones */
+@media (max-width: 480px) {
+    .main p,
+    .main2 p {
+        font-size: 16px;
+    }
+
+    .main button,
+    .main2 button,
+    #shop-ip,
+    .main2 #buy {
+        font-size: 14px;
+        padding: 9px 14px;
+    }
+
+    .product,
+    .product1 {
+        min-height: 340px;
+    }
+
+    .footer-links > div {
+        width: 100%;
+    }
+}
+/* Full width fix */
+html, body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+.main,
+.main2,
+.main3,
+.product,
+.product1,
+.slider {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+.product-grid {
+    width: 100%;
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+    .main,
+    .main2,
+    .main3 {
+        width: 100%;
+        margin-left: 0;
+        margin-right: 0;
+    }
+}
